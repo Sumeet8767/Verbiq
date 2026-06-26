@@ -1,0 +1,24 @@
+# Virtual environments
+venv/
+verb/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+
+# Runtime-generated files
+suspicious_frames/
+recordings/
+data/*.db
+*.wav
+
+# IDE
+.vscode/
+.idea/
