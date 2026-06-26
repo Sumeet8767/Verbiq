@@ -19,6 +19,13 @@ suspicious_frames/
 recordings/
 *.wav
 
+# Database
+*.db
+
 # IDE
 .vscode/
 .idea/
+
+# OS
+Thumbs.db
+.DS_Store
