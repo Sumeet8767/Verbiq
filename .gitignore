@@ -6,17 +6,17 @@ verb/
 __pycache__/
 *.py[cod]
 
-# Environment variables
+# Environment
 .env
+.env.local
 
 # Logs
 logs/
 *.log
 
-# Runtime-generated files
+# Runtime generated
 suspicious_frames/
 recordings/
-data/*.db
 *.wav
 
 # IDE
